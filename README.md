@@ -2,9 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,100:302b63&height=120&section=header" width="100%"/>
 
-# [Arshad Shaikh]
+# Arshad Shaikh
 
-**Frontend Developer · React · Open to Opportunities**
+**Full Stack Developer · React · Open to Opportunities**
 
 *AI/ML background · Building interfaces that make complex data simple*
 
